@@ -1,0 +1,14 @@
+name: RankPlugin
+version: '1.0.1'
+main: de.chatgpt.ranks.RankPlugin
+api-version: '1.21'
+author: ChatGPT
+commands:
+  setrank:
+    description: Setzt den Rang eines Spielers.
+    usage: /setrank <spieler> <Owner|ADMIN|VIP|Elite|Pro|Player>
+    permission: rankplugin.setrank
+permissions:
+  rankplugin.setrank:
+    description: Darf Ränge setzen.
+    default: op
